@@ -8,7 +8,7 @@ const navItems = [
     { name: 'home', href: '/' },
     { name: 'team', href: '/team' },
     { name: 'story', href: '/story' },
-    { name: 'contact', href: 'https://calendar.app.google/9mrnXME5JRr2D6Ro6' },
+    { name: 'contact', href: 'https://calendar.app.google/AFzip9gWWDvH7xTf6' },
 ];
 
 interface NavbarProps {
